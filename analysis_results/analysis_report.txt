@@ -1,0 +1,38 @@
+
+COVID-19 ANALYSIS REPORT
+_________________________
+
+Generated on: 2025-09-02 14:40:56
+Original dataset: country_wise_latest.csv
+
+DATASET OVERVIEW
+----------------
+- Total records: 187
+- Total columns: 16
+- Date range: N/A to N/A
+- Countries/regions: 187
+
+COLUMNS ANALYZED
+----------------
+- country: object | 187 unique values | 0 nulls
+- total_cases: int64 | 184 unique values | 0 nulls
+- total_deaths: int64 | 150 unique values | 0 nulls
+- total_recovered: int64 | 178 unique values | 0 nulls
+- Active: int64 | 173 unique values | 0 nulls
+- New cases: int64 | 122 unique values | 0 nulls
+- New deaths: int64 | 38 unique values | 0 nulls
+- New recovered: int64 | 103 unique values | 0 nulls
+- Deaths / 100 Cases: float64 | 145 unique values | 0 nulls
+- Recovered / 100 Cases: float64 | 177 unique values | 0 nulls
+- Deaths / 100 Recovered: float64 | 155 unique values | 0 nulls
+- Confirmed last week: int64 | 183 unique values | 0 nulls
+- 1 week change: int64 | 162 unique values | 0 nulls
+- 1 week % increase: float64 | 169 unique values | 0 nulls
+- WHO Region: object | 6 unique values | 0 nulls
+- death_rate: float64 | 170 unique values | 0 nulls
+
+INSIGHTS & SUMMARY
+------------------
+- Top affected countries: US, Brazil, India, Russia, South Africa
+- Global death rate: 3.97%
+- Global vaccination rate: N/A
